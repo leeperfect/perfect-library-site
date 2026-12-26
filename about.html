@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>关于书房与阅读说明 — Perfect Library</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c1a17'/%3E%3Ctext x='5' y='22' fill='%23f7f4ed' font-family='Georgia,serif' font-weight='700' font-size='16'%3EPL%3C/text%3E%3C/svg%3E">
+  <script>(function(){try{var d=document.documentElement;d.dataset.theme=localStorage.getItem('pl_theme')||'paper';d.dataset.size=localStorage.getItem('pl_size')||'md';d.dataset.font=localStorage.getItem('pl_font')||'serif';d.dataset.width=localStorage.getItem('pl_width')||'normal';}catch(e){}})();</script>
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body data-root="./">
+  <header class="site-chrome">
+    <div class="chrome-inner">
+      <div class="brand-cluster">
+        <a class="brand-mark" href="./index.html"><span class="brand-emblem">P</span><span>← 返回书房首页</span></a>
+      </div>
+      <div class="chrome-actions">
+        <button type="button" class="chip-btn" data-theme-cycle>☀ 暖纸</button>
+        <button type="button" class="chip-btn" data-vault-trigger>🔒 解锁私密馆藏</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-container" style="max-width:780px">
+    <p class="folio-eyebrow">ABOUT THE DIGITAL STUDY</p>
+    <h1 class="hero-title" style="font-size:34px;margin-bottom:24px">阅读、私密口令与打印指南</h1>
+    <div class="reading-body" lang="zh-CN">
+      <h2>1. 馆藏构成与扩展方式</h2>
+      <p><strong>Perfect Library</strong> 用于集中管理个人长期研读的跨领域学习资料：</p>
+      <ul>
+        <li><strong>Dan Koe 双语研读馆</strong>：共 293 项资料（242 篇公开长文、19 篇付费订阅全文、32 份随文提示词与课程模板），均支持「中文精译」「中英逐段对照」「English 原文」三种阅读模式无缝切换。</li>
+        <li><strong>读书笔记与跨界学习</strong>：直接对应本机知识库中的 <code>01-读书笔记/</code> 与 <code>03-跨界学习/</code> 文件夹，放入 Markdown 文件并运行构建脚本即可自动上书架。</li>
+      </ul>
+
+      <h2>2. 公开阅览与私密馆藏加密（AES-256-GCM）</h2>
+      <p>为兼顾公开分享展示与付费订阅版权保护，本站采用分级访问机制：</p>
+      <ul>
+        <li><strong>公开资料</strong>：全部免费长文与公开随文提示词均可直接阅读、全文检索与打印。</li>
+        <li><strong>私密馆藏（🔒）</strong>：19 篇 Substack 付费全文、31 份付费随文课件及标记为 <code>private: true</code> 的个人私密笔记，在构建时使用 <strong>PBKDF2-HMAC-SHA256（210,000 次迭代）+ AES-256-GCM</strong> 加密，静态源码中不含任何明文与密钥。输入个人阅读口令后在浏览器本地即时解密，默认保留 30 天解锁状态，可随时点击顶部「🔓 私密已解锁」一键清除锁定。</li>
+      </ul>
+
+      <h2>3. 个性化排版与 A4 归档打印</h2>
+      <p>在任意阅读页右上角点击 <strong>Aa</strong> 即可调整「暖纸 / 羊皮 / 夜读」主题、四档字号、衬线/无衬线字体及版心宽度；点击 <strong>打印 / PDF</strong> 会自动预解码文内全部配图并隐藏网页导航栏，输出干净的 A4 纸质研读排版。</p>
+
+      <p style="margin-top:32px"><a class="btn btn-accent" href="./index.html" style="color:var(--accent-ink);text-decoration:none">返回数字书房首页</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>Perfect Library · 个人数字书房</span>
+    <span>原文版权归原作者及相关权利人</span>
+  </footer>
+  <script defer src="./assets/app.js"></script>
+</body></html>
